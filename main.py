@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "I didn't make him late; he kept hitting snooze and hugging me like I was the weekend."
+LINE = "In my defense, Your Honor, he set three alarms and chose me every time — I'm not an accomplice, I'm the getaway bed."
 
 
 def main() -> None:
